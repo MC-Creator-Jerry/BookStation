@@ -173,7 +173,7 @@ window.BS = (function () {
       box.innerHTML =
         '<a class="bs-link" href="' + pre + 'api/sso/start?next=' +
         encodeURIComponent(location.pathname + location.search) +
-        '">登录</a>' + '<button type="button" class="pwd-login-btn" style="margin-left:8px;cursor:pointer;background:none;border:0;color:inherit;text-decoration:underline;font:inherit">密码登录</button>';
+        '">登录/注册</a>';
     }
   }
   async function mountAuth() {
